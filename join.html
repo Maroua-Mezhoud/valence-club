@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="title_join">Join Valence Club</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500&family=Cairo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="index.html"><img src="favicon.png" alt=""><span>Valence Club</span></a>
+<ul>
+<li><a href="index.html" data-i18n="n_home">Home</a></li>
+<li><a class="btn sm" href="join.html" data-i18n="n_join">Join</a></li>
+</ul>
+<div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="fr" aria-pressed="false">FR</button><button data-lang="ar" aria-pressed="false">AR</button></div>
+</div></header>
+<main>
+<section id="join" class="join page"><div class="wrap narrow">
+<h2 data-i18n="j_h"></h2>
+
+<form id="form" novalidate>
+<div class="prog" aria-hidden="true"><i class="on"></i><i></i></div>
+<p class="stage" id="stage"></p>
+<div class="pane" data-pane="0">
+<label><span data-i18n="l_name"></span><input name="full_name" required autocomplete="name"></label>
+<label><span data-i18n="l_id"></span><input name="student_id" required inputmode="numeric"></label>
+<label><span data-i18n="l_phone"></span><input name="phone" required type="tel" inputmode="tel" dir="ltr" placeholder="05XXXXXXXX"></label>
+<label><span data-i18n="l_email"></span><input name="email" type="email" dir="ltr"></label>
+<label><span data-i18n="l_level"></span>
+<select name="level" required><option value="" data-i18n="o_lv"></option>
+<option value="Licence 1" data-i18n="lv1"></option><option value="Licence 2" data-i18n="lv2"></option><option value="Licence 3" data-i18n="lv3"></option><option value="Master 1" data-i18n="lv4"></option><option value="Master 2" data-i18n="lv5"></option></select></label>
+</div>
+<div class="pane" data-pane="1" hidden>
+<label><span data-i18n="l_field"></span>
+<select name="field" required><option value="" data-i18n="o_f"></option><option value="Chemistry" data-i18n="tag_c"></option><option value="Physics" data-i18n="tag_p"></option><option value="Both" data-i18n="tag_b"></option></select></label>
+<label><span data-i18n="l_exp"></span>
+<select name="experience" required><option value="" data-i18n="o_x"></option><option value="Beginner" data-i18n="ex1"></option><option value="Intermediate" data-i18n="ex2"></option><option value="Advanced" data-i18n="ex3"></option></select></label>
+<label><span data-i18n="l_skills"></span><textarea name="skills" rows="3"></textarea></label>
+<label><span data-i18n="l_notes"></span><textarea name="notes" rows="3"></textarea></label>
+<label class="check"><input type="checkbox" name="agree"><span data-i18n="agree"></span></label>
+<p class="privacy" data-i18n="privacy"></p>
+</div>
+<p id="msg" class="msg" role="alert" aria-live="polite"></p>
+<div class="actions">
+<button class="btn ghost" type="button" id="back" hidden data-i18n="back"></button>
+<button class="btn" type="submit" id="go"></button>
+</div>
+</form>
+
+<div id="done" class="done" hidden>
+<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M14 27l8 8 16-17"/></svg>
+<h3 data-i18n="d_h"></h3>
+<p id="doneName"></p>
+<p data-i18n="d_p"></p>
+<a class="btn" href="index.html" data-i18n="d_home"></a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap"><p class="quote" data-i18n="quote"></p><p class="social"><a href="https://www.instagram.com/valence_club/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span>@valence_club</span></a><a href="mailto:valenceclub57@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>valenceclub57@gmail.com</span></a></p><p class="aff-foot"><span data-i18n="aff1"></span> · <span data-i18n="aff2"></span></p></div></footer>
+<script defer src="i18n.js"></script>
+<script defer src="script.js"></script>
+<script defer src="anim.js"></script>
+</body>
+</html>
